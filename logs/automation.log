@@ -351,3 +351,34 @@
 21:13:28.190 [main] INFO  - the user is on Home page
 21:13:41.267 [main] INFO  - the user selects Chennai
 21:13:41.625 [main] INFO  - the popular used cars should be displayed
+21:23:37.119 [main] INFO  - the user is on the home page
+21:23:37.154 [main] INFO  - the user clicks the login icon
+21:23:39.454 [main] INFO  - the user is on the home page
+21:23:39.456 [main] INFO  - the user clicks the login icon
+21:23:41.731 [main] INFO  - the user is on the Home page
+21:23:41.733 [main] INFO  - the user navigates to the Upcoming Bikes page
+21:23:44.730 [main] INFO  - the user is on Home page
+21:23:44.732 [main] INFO  - the user is on Home page
+21:24:22.414 [main] INFO  - the user is on the home page
+21:24:22.451 [main] INFO  - the user clicks the login icon
+21:24:22.606 [main] INFO  - the user clicks the Google sign-in button
+21:24:24.780 [main] INFO  - the user enters an invalid email from excel
+21:24:32.875 [main] INFO  - the user clicks Next
+21:24:33.078 [main] INFO  - error message should be displayed
+21:25:00.979 [main] INFO  - the user is on the home page
+21:25:00.981 [main] INFO  - the user clicks the login icon
+21:25:01.109 [main] INFO  - the user clicks the Google sign-in button
+21:25:03.283 [main] INFO  - the user enters an invalid email from excel
+21:25:11.062 [main] INFO  - the user clicks Next
+21:25:11.226 [main] INFO  - error message should be displayed
+21:25:28.886 [main] INFO  - the user is on the Home page
+21:25:28.888 [main] INFO  - the user navigates to the Upcoming Bikes page
+21:25:49.877 [main] INFO  - the user applies the Honda brand filter
+21:25:56.923 [main] INFO  - the user should see a list of upcoming Honda bikes under 4 lakh
+21:25:57.832 [main] INFO  - each bike should have a non empty name
+21:25:57.833 [main] INFO  - each bike should have a non empty price
+21:25:57.835 [main] INFO  - each bike should have a non empty expected launch date
+21:26:18.575 [main] INFO  - the user is on Home page
+21:26:18.577 [main] INFO  - the user is on Home page
+21:26:28.698 [main] INFO  - the user selects Chennai
+21:26:28.839 [main] INFO  - the popular used cars should be displayed
